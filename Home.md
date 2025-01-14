@@ -1,5 +1,3 @@
-
-***
 # TypeScript
 ## Welcome to the Basic-TypeScript wiki!
 
